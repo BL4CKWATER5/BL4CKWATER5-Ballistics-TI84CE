@@ -1,6 +1,6 @@
 BL4CKWATER5 BALLISTICS (TI-84 Plus CE)
 
-Self-contained TI-BASIC ballistics and DOPE calculator built for TI-84 Plus CE and TI-84 Plus CE Python calculators (OS 5.0+, including 2015-2016 units). Runs from a single .8xp file with no extra picture files, assembly hooks, or external apps required.
+Self-contained ballistics and DOPE calculator built for TI-84 Plus CE and TI-84 Plus CE Python calculators (OS 5.0+, including 2015-2016 units). Runs from a single .8xp file with no extra picture files, assembly hooks, or external apps required.
 
 Compatibility
 
