@@ -63,4 +63,4 @@ Disclaimers
 
 Author & License
 
-Created by BL4ACKWATER5 for BL4CKWATER5-Ballistics-TI84CE. Licensed under the MIT License (LICENSE).
+Created by BL4ACKWATER5 Licensed under the MIT License (LICENSE).
