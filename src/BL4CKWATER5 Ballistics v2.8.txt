@@ -1,1 +1,1331 @@
+"CREATED BY STILLW4TER5"
 
+Degree
+
+Func
+
+Full
+
+FnOff :PlotsOff :AxesOff
+
+GridOff
+
+BorderColor 1
+
+BackgroundOn 20
+
+0→Xmin:264→Xmax:0→Ymin:164→Ymax
+
+ClrDraw
+
+1→R:1116.44→M
+
+Line(1,1,263,1,1,17,1)
+
+Line(1,163,263,163,1,17,1)
+
+Line(1,1,1,163,1,17,1)
+
+Line(263,1,263,163,1,17,1)
+
+Line(4,160,18,160,1,12,1)
+
+Line(4,152,4,160,1,12,1)
+
+Line(246,160,260,160,1,12,1)
+
+Line(260,152,260,160,1,12,1)
+
+Line(4,4,18,4,1,12,1)
+
+Line(4,4,4,12,1,12,1)
+
+Line(246,4,260,4,1,12,1)
+
+Line(260,4,260,12,1,12,1)
+
+Circle(132,108,32,17,1)
+
+Circle(132,108,21,24,1)
+
+Circle(132,108,10,11,1)
+
+Line(132,121,132,148,1,12,1)
+
+Line(132,68,132,95,1,12,1)
+
+Line(92,108,119,108,1,12,1)
+
+Line(145,108,172,108,1,12,1)
+
+Pt-On(132,108,2,11)
+
+Line(8,52,256,52,1,11,2)
+
+Line(8,49,256,49,1,17,1)
+
+TextColor(12)
+
+Text(121,50,"BL4CKWATER5 BALLISTICS")
+
+Text(134,47,"Multi-Caliber Rifle Edition")
+
+Text(147,84,"[ Press Any Key ]")
+
+DispGraph
+
+getKey
+
+Repeat getKey:End
+
+BackgroundOff
+
+Lbl 1
+
+Menu("BL4CKWATER5 BALLISTICS","RIMFIRE & AR-15",10,"SHORT ACTION/BRUSH",11,"LONG ACTION/MAGNUM",12,"CUSTOM RIFLE",E,"ATMOSPHERE (ENV)",14,"FIELD GUIDE",20,"QUIT",Q)
+
+Lbl 14
+
+0→I
+
+Goto 15
+
+Lbl 16
+
+1→I
+
+Lbl 15
+
+ClrHome
+
+Output(1,1,"+========================+")
+
+Output(2,1,":   ATMOSPHERE / ENV     :")
+
+Output(3,1,"+========================+")
+
+Output(4,1,"CUR RHO:")
+
+Output(4,10,round(R,3))
+
+Output(5,1,"CUR SOS:")
+
+Output(5,10,round(M,1))
+
+Output(5,18,"FPS")
+
+Output(6,1,"STD=0FT/59F (-1=CANCEL)")
+
+Input "ALTITUDE (FT): ",X
+
+If (X<0)(I=0):Goto 1
+
+If X<0:Goto 2
+
+If X>20000:20000→X
+
+Input "TEMP (DEG F): ",Y
+
+If Y<0-60:0-60→Y
+
+If Y>140:140→Y
+
+((1-6.87535/10^6*X)^5.2561)*(518.67/(Y+459.67))→R
+
+49.022*(Y+459.67)^.5→M
+
+ClrHome
+
+Output(3,1,"+========================+")
+
+Output(4,1,": ENV UPDATED (AIR DENS) :")
+
+Output(5,1,"  RATIO:")
+
+Output(5,10,round(R,3))
+
+Output(6,1,"  SOS  :")
+
+Output(6,10,round(M,1))
+
+Output(6,18,"FPS")
+
+Output(7,1,"+========================+")
+
+Output(9,1,"    [PRESS ANY KEY]")
+
+getKey
+
+Repeat getKey:End
+
+If I=0:Goto 1
+
+Goto 2
+
+Lbl 10
+
+Menu("RIMFIRE & AR-15","10/22 .22LR SV",A,"10/22 .22LR HV",B,".223 REM 55GR",C,".223 REM 77GR",D,".300BLK 110 SUP",R1,".300BLK 220 SUB",R2,"< BACK",1)
+
+Lbl 11
+
+Menu("SHORT ACTION/BRUSH","7.62X39 123GR",R3,".30-30 WIN 150GR",R4,".243 WIN 100GR",R5,"6.5 CM 140GR",R6,".308 WIN 168GR",R7,"< BACK",1)
+
+Lbl 12
+
+Menu("LONG ACTION/MAGNUM",".270 WIN 130GR",R8,".30-06 150GR SP",R9,"7MM REM MAG 162GR",S1,".300 WM 180GR",S2,"< BACK",1)
+
+Lbl A
+
+"10/22 .22LR SV"→Str1
+
+1070→V:.125→B:1.5→H:50→Z
+
+Goto 2
+
+Lbl B
+
+"10/22 .22LR HV"→Str1
+
+1235→V:.125→B:1.5→H:50→Z
+
+Goto 2
+
+Lbl C
+
+".223 REM 55GR"→Str1
+
+2950→V:.243→B:2.5→H:100→Z
+
+Goto 2
+
+Lbl D
+
+".223 REM 77GR"→Str1
+
+2700→V:.372→B:2.5→H:100→Z
+
+Goto 2
+
+Lbl R1
+
+".300BLK 110GR"→Str1
+
+2375→V:.29→B:2.5→H:100→Z
+
+Goto 2
+
+Lbl R2
+
+".300BLK 220SB"→Str1
+
+1010→V:.608→B:2.5→H:50→Z
+
+Goto 2
+
+Lbl R3
+
+"7.62X39 123GR"→Str1
+
+2350→V:.295→B:1.5→H:100→Z
+
+Goto 2
+
+Lbl R4
+
+".30-30 150GR"→Str1
+
+2390→V:.186→B:1.5→H:100→Z
+
+Goto 2
+
+Lbl R5
+
+".243 WIN 100GR"→Str1
+
+2960→V:.405→B:1.5→H:100→Z
+
+Goto 2
+
+Lbl R6
+
+"6.5 CM 140GR"→Str1
+
+2710→V:.646→B:1.75→H:100→Z
+
+Goto 2
+
+Lbl R7
+
+".308 WIN 168GR"→Str1
+
+2650→V:.462→B:1.75→H:100→Z
+
+Goto 2
+
+Lbl R8
+
+".270 WIN 130GR"→Str1
+
+3060→V:.409→B:1.5→H:100→Z
+
+Goto 2
+
+Lbl R9
+
+".30-06 150GR"→Str1
+
+2910→V:.338→B:1.5→H:100→Z
+
+Goto 2
+
+Lbl S1
+
+"7MM RM 162GR"→Str1
+
+2940→V:.631→B:1.75→H:100→Z
+
+Goto 2
+
+Lbl S2
+
+".300 WM 180GR"→Str1
+
+2960→V:.507→B:1.75→H:100→Z
+
+Goto 2
+
+Lbl E
+
+ClrHome
+
+Disp "","",""
+
+Output(1,1,"+========================+")
+
+Output(2,1,": BL4CKWATER5 - CUSTOM   :")
+
+Output(3,1,"+========================+")
+
+Input "MUZZLE VEL (0=BK):",X
+
+If X≤0:Goto 1
+
+"CUSTOM RIFLE"→Str1
+
+X→V
+
+If V<100:100→V
+
+Input "G1 BALLISTIC COEF: ",B
+
+Input "SIGHT HEIGHT (IN): ",H
+
+Input "ZERO RANGE (YDS): ",Z
+
+If B<.05:.05→B
+
+If H≤0:1.5→H
+
+If Z≤0:50→Z
+
+Goto 2
+
+Lbl H
+
+ClrHome
+
+Disp "","","",""
+
+Output(1,1,"+========================+")
+
+Output(1,4,Str1)
+
+Output(2,1,": ZER:")
+
+Output(2,8,Z)
+
+Output(2,14,"HT:")
+
+Output(2,18,H)
+
+Output(2,26,":")
+
+Output(3,1,"+========================+")
+
+Output(4,1,"UPDATE SETUP (0=CANCEL):")
+
+Input "NEW ZERO (YDS): ",X
+
+If X≤0:Goto 2
+
+Input "NEW SIGHT HT (IN):",Y
+
+If Y≤0:Goto 2
+
+X→Z:Y→H
+
+Goto 2
+
+Lbl 2
+
+Menu("BW: "+Str1,"SINGLE SHOT",F,"SHOT ANGLE",K,"MOVING LEAD",M,"RANGE TABLE",G,"EDIT ZERO / HT",H,"ATMOSPHERE (ENV)",16,"FIELD GUIDE",22,"MAIN MENU",1)
+
+Lbl 20
+
+0→I
+
+Goto 21
+
+Lbl 22
+
+1→I
+
+Lbl 21
+
+1→J
+
+While (J>0)(J<5)
+
+ClrHome
+
+If J=1:Then
+
+Output(1,1,"+== FIELD GUIDE (1/4) ===+")
+
+Output(2,1,"SPEED STATUS (59F REF):")
+
+Output(3,1," SUP:1230+ FPS SUPERSONIC")
+
+Output(4,1," TRN: 970-1230 TRANSONIC")
+
+Output(5,1," SUB: <970 FPS SUBSONIC")
+
+Output(6,1,"ELEV + CLICKS:")
+
+Output(7,1," POI - = LOW / + = HIGH")
+
+Output(8,1," 1/4: 1/4 MOA CLICKS")
+
+Output(9,1," C: 0.1MIL ELV 1/4MOA WND")
+
+Output(10,1,"<:EXIT       [ANY KEY]:P2")
+
+End
+
+If J=2:Then
+
+Output(1,1,"+== FIELD GUIDE (2/4) ===+")
+
+Output(2,1,"WIND ANGLE (TARGET=12:00)")
+
+Output(3,1," 90 DEG: FULL CROSSWIND")
+
+Output(4,1," (3:00 OR 9:00)")
+
+Output(5,1," 45 DEG: QUARTERING WIND")
+
+Output(6,1," (1:30/4:30/7:30/10:30)")
+
+Output(7,1," 30 DEG: SLIGHT ANGLE")
+
+Output(8,1," (1/5/7/11 O'CLOCK)")
+
+Output(9,1," 0 DEG: HEAD/TAIL (NONE)")
+
+Output(10,1,"<:P1         [ANY KEY]:P3")
+
+End
+
+If J=3:Then
+
+Output(1,1,"+== FIELD GUIDE (3/4) ===+")
+
+Output(2,1,"WIND GOLDEN RULE:")
+
+Output(3,1," ALWAYS HOLD OR DIAL INTO")
+
+Output(4,1," WHERE WIND COMES FROM!")
+
+Output(5,1," - FROM LEFT = DIAL/AIM L")
+
+Output(6,1," - FROM RIGHT = DIAL/AIM R")
+
+Output(7,1,"RANGE TABLE COLUMNS:")
+
+Output(8,1," YD=RANGE IN=BULLET POI")
+
+Output(9,1," MOA/MIL=ELV WMOA=WIND")
+
+Output(10,1,"<:P2         [ANY KEY]:P4")
+
+End
+
+If J=4:Then
+
+Output(1,1,"+== FIELD GUIDE (4/4) ===+")
+
+Output(2,1,"SHOT ANGLES (UP OR DOWN):")
+
+Output(3,1," 10D=SLIGHT 20D=GENTLE")
+
+Output(4,1," 30D=STAND 40D/45D=STEEP")
+
+Output(5,1," 60D=CLIFF (UP/DN=HIGHER)")
+
+Output(6,1,"MOVING TARGET LEAD:")
+
+Output(7,1," HOLD AHEAD OF MOVING TGT")
+
+Output(8,1," WALK=3MPH TROT=6-10MPH")
+
+Output(9,1," RUN=15+MPH (90 DEG=CROSS)")
+
+Output(10,1,"<:P3       [ANY KEY]:EXIT")
+
+End
+
+getKey
+
+0→K
+
+Repeat K:getKey→K:End
+
+If K=45:5→J
+
+If K=24:Then
+
+J-1→J
+
+Else
+
+If K≠45:J+1→J
+
+End
+
+End
+
+If I=0:Goto 1
+
+Goto 2
+
+Lbl F
+
+1→L
+
+0→Q:0→D:0→θ
+
+ClrHome
+
+Disp "","","","",""
+
+Output(1,1,"+========================+")
+
+Output(1,4,Str1)
+
+Output(2,1,": MV:")
+
+Output(2,6,V)
+
+Output(2,12,"FPS BC:")
+
+Output(2,19,B)
+
+Output(2,26,":")
+
+Output(3,1,": HT:")
+
+Output(3,6,H)
+
+Output(3,10,"IN ZR:")
+
+Output(3,17,Z)
+
+Output(3,22,"YD")
+
+Output(3,26,":")
+
+Output(4,1,"+========================+")
+
+Output(5,1,"SINGLE SHOT SETUP:")
+
+Input "TARGET YDS (0=BK): ",O
+
+If O≤0:Goto 2
+
+O→P
+
+Goto 3
+
+Lbl K
+
+3→L
+
+0→D:0→θ
+
+ClrHome
+
+Disp "","","","",""
+
+Output(1,1,"+========================+")
+
+Output(1,4,Str1)
+
+Output(2,1,": MV:")
+
+Output(2,6,V)
+
+Output(2,12,"FPS BC:")
+
+Output(2,19,B)
+
+Output(2,26,":")
+
+Output(3,1,": HT:")
+
+Output(3,6,H)
+
+Output(3,10,"IN ZR:")
+
+Output(3,17,Z)
+
+Output(3,22,"YD")
+
+Output(3,26,":")
+
+Output(4,1,"+========================+")
+
+Output(5,1,"UPHILL / DOWNHILL SOLVER:")
+
+Input "SLANT YDS (0=BK): ",O
+
+If O≤0:Goto 2
+
+O→P
+
+Goto 39
+
+Lbl 30
+
+ClrHome
+
+Lbl 39
+
+Menu("SELECT SHOT ANGLE:","10D (SLIGHT SLOPE)",31,"20D (GENTLE HILL)",32,"30D (TREE STAND)",33,"40D (STEEP HILL)",34,"45D (VERY STEEP)",35,"60D (CLIFF/EXTREME)",36,"CUSTOM DEG (0-89)",37,"< BACK (SLANT YDS)",K,"< RIFLE MENU",2)
+
+Lbl 31
+
+10→Q
+
+Goto 38
+
+Lbl 32
+
+20→Q
+
+Goto 38
+
+Lbl 33
+
+30→Q
+
+Goto 38
+
+Lbl 34
+
+40→Q
+
+Goto 38
+
+Lbl 35
+
+45→Q
+
+Goto 38
+
+Lbl 36
+
+60→Q
+
+Goto 38
+
+Lbl 37
+
+ClrHome
+
+Disp "UPHILL / DOWNHILL CUSTOM:"
+
+Input "SHOT ANGLE (0-89):",Q
+
+Lbl 38
+
+abs(Q)→Q
+
+If Q>89:89→Q
+
+O→P
+
+ClrHome
+
+Disp "SLANT YARDS:",O
+
+Disp "SHOT ANGLE (DEG):",Q
+
+Disp "-------------------------"
+
+Goto 3
+
+Lbl M
+
+4→L
+
+0→Q
+
+ClrHome
+
+Disp "","","",""
+
+Output(1,1,"+========================+")
+
+Output(1,4,Str1)
+
+Output(2,1,": MV:")
+
+Output(2,6,V)
+
+Output(2,12,"FPS BC:")
+
+Output(2,19,B)
+
+Output(2,26,":")
+
+Output(3,1,": HT:")
+
+Output(3,6,H)
+
+Output(3,10,"IN ZR:")
+
+Output(3,17,Z)
+
+Output(3,22,"YD")
+
+Output(3,26,":")
+
+Output(4,1,"+========================+")
+
+Input "TGT YARDS (0=BK): ",O
+
+If O≤0:Goto 2
+
+Input "TGT SPEED (MPH): ",D
+
+Input "TGT DEG (90=CROSS):",θ
+
+abs(D)→D
+
+abs(θ)→θ
+
+O→P
+
+Goto 3
+
+Lbl G
+
+2→L
+
+0→Q:0→θ
+
+ClrHome
+
+Disp "","","",""
+
+Output(1,1,"+========================+")
+
+Output(1,4,Str1)
+
+Output(2,1,": MV:")
+
+Output(2,6,V)
+
+Output(2,12,"FPS BC:")
+
+Output(2,19,B)
+
+Output(2,26,":")
+
+Output(3,1,": HT:")
+
+Output(3,6,H)
+
+Output(3,10,"IN ZR:")
+
+Output(3,17,Z)
+
+Output(3,22,"YD")
+
+Output(3,26,":")
+
+Output(4,1,"+========================+")
+
+Input "START YDS (0=BK): ",O
+
+If O≤0:Goto 2
+
+Input "END YARDS: ",P
+
+Input "STEP YARDS: ",D
+
+If P<O:O→P
+
+If D≤0:25→D
+
+Lbl 3
+
+ClrHome
+
+Disp "","",""
+
+Output(1,1,"+========================+")
+
+Output(1,4,Str1)
+
+If L=2:Then
+
+Output(2,1,": START:")
+
+Else
+
+Output(2,1,": RANGE:")
+
+End
+
+Output(2,10,round(O,0))
+
+Output(2,16,"YD")
+
+Output(2,26,":")
+
+Output(3,1,"+========================+")
+
+Input "WIND MPH (-1=BK): ",W
+
+If W<0:Goto 51
+
+If W>199:199→W
+
+0→A
+
+If W>0:Then
+
+Input "WIND DEG (-1=BK): ",A
+
+End
+
+If A<0:Goto 3
+
+If A>360:360→A
+
+If O<1:1→O
+
+If P<O:O→P
+
+ClrHome
+
+Output(3,1,"+========================+")
+
+Output(4,1,": BL4CKWATER5 BALLISTICS :")
+
+Output(5,1,":  INTEGRATING G1 DRAG   :")
+
+Output(6,1,":  + WIND LAG SOLUTION   :")
+
+Output(7,1,"+========================+")
+
+1→I
+
+0→C
+
+Goto 4
+
+Lbl 5
+
+If I=1:Goto 6
+
+If (L=2)(J≠24):Then
+
+Output(10,1,"<:YDS  >:WIND  [ENT]:MENU")
+
+getKey
+
+0→J
+
+Repeat J:getKey→J:End
+
+End
+
+If J=24:Goto 51
+
+If (J=25)(L=3):Goto 30
+
+If J=26:Goto 3
+
+Goto 2
+
+Lbl 51
+
+If L=1:Goto F
+
+If L=2:Goto G
+
+If L=3:Goto K
+
+If L=4:Goto M
+
+Goto 2
+
+Lbl 6
+
+12*Y→C
+
+2→I
+
+3*O→N
+
+If L=2:Then
+
+ClrHome
+
+Output(1,1,"+========================+")
+
+Output(1,2,Str1)
+
+Output(1,16," W:")
+
+Output(1,19,"   ")
+
+Output(1,19,round(W,0))
+
+Output(1,22,"@")
+
+Output(1,23,"   ")
+
+Output(1,23,round(A,0))
+
+Output(2,1,"YD   IN     MOA  MIL  WMOA")
+
+3→J
+
+End
+
+Goto 4
+
+Lbl 4
+
+0→X:V→U:0→T:0→Y:0→S
+
+While X<3*(Z*(I=1)+P*(I=2))
+
+15→E
+
+If X+E>3*(Z*(I=1)+P*(I=2)):3*(Z*(I=1)+P*(I=2))-X→E
+
+If (I=2)(X<N)(X+E>N)(N≤3*P):N-X→E
+
+U*(1116.44/M)→G
+
+If G<1230:Then
+
+4.6762/10^5*G^2→K
+
+If G≥790:5.9353/10^8*G^3→K
+
+If G≥970:6.3368/10^14*G^5→K
+
+Else
+
+9.5697/10^8*G^3→K
+
+If G≥1370:1.316/10^4*G^2→K
+
+If G≥1800:1.248/10^3*G^1.7→K
+
+If G≥2600:4.0649/10^3*G^1.55→K
+
+End
+
+(K/B)*R*(M/1116.44)^2→K
+
+E/max(50,U-.5*K*(E/U))→F
+
+Y+(S+.5*32.174*F)*F→Y
+
+S+(32.174-K*S/U)*F→S
+
+max(50,U-K*F)→U
+
+T+F→T
+
+X+E→X
+
+If (I=2)(X≥N)(N≤3*P):Then
+
+((H+C)/Z)*(N/3)-H-12*Y*cos(Q)→E
+
+abs(E)/((N/3)*.010472)→F
+
+abs(E)/((N/3)*.036)→G
+
+17.6*W*abs(sin(A))*max(0,T-N/V)→K
+
+If L=2:Then
+
+Output(J,1,round(N/3,0))
+
+Output(J,6,round(E,1))
+
+Output(J,13,round(F,1))
+
+Output(J,18,round(G,1))
+
+K/((N/3)*.010472)→E
+
+If E<100:Output(J,23,round(E,1))
+
+If E≥100:Output(J,23,round(E,0))
+
+J+1→J
+
+If (J=10)(N+3*D≤3*P):Then
+
+Output(10,1,"<:BACK   [ANY KEY]:MORE ")
+
+getKey
+
+0→K
+
+Repeat K:getKey→K:End
+
+If K=24:Then
+
+3*P→X
+
+24→J
+
+Else
+
+ClrHome
+
+Output(1,1,"+========================+")
+
+Output(1,2,Str1)
+
+Output(1,16," W:")
+
+Output(1,19,"   ")
+
+Output(1,19,round(W,0))
+
+Output(1,22,"@")
+
+Output(1,23,"   ")
+
+Output(1,23,round(A,0))
+
+Output(2,1,"YD   IN     MOA  MIL  WMOA")
+
+3→J
+
+End
+
+End
+
+N+3*D→N
+
+Else
+
+K/((N/3)*.010472)→Y
+
+K/((N/3)*.036)→S
+
+ClrHome
+
+If L=4:Then
+
+17.6*D*abs(sin(θ))*T→X
+
+Output(1,1,"+========================+")
+
+Output(1,4,Str1)
+
+Output(2,1,"RNG:")
+
+Output(2,5,round(N/3,0))
+
+Output(2,10,"YD")
+
+Output(2,14,"TOF:")
+
+Output(2,18,round(T,2))
+
+Output(2,23,"S")
+
+Output(3,1,"TGT:")
+
+Output(3,5,round(D,0))
+
+Output(3,8,"M@")
+
+Output(3,10,round(θ,0))
+
+Output(3,13,"D")
+
+Output(3,14,"VEL:")
+
+Output(3,18,round(U,0))
+
+Output(3,23,"FPS")
+
+Output(4,1,"+----- MOVING LEAD ------+")
+
+Output(5,1,"LEAD:")
+
+Output(5,6,round(X,1))
+
+Output(5,12,"IN")
+
+Output(5,15,"(")
+
+Output(5,16,round(X/12,1))
+
+Output(5,21,"FT)")
+
+Output(6,1,"HOLD:")
+
+Output(6,6,round(X/((N/3)*.010472),1))
+
+Output(6,12,"MOA")
+
+Output(6,16,round(X/((N/3)*.036),1))
+
+Output(6,21,"MIL")
+
+Output(7,1,"+---- ELEV + WINDAGE ----+")
+
+If round(E,1)=0:Then
+
+Output(8,1,"ELV: DEAD ON ZERO (0.0)")
+
+Else
+
+If E<0:Output(8,1,"ELV: UP")
+
+If E>0:Output(8,1,"ELV: DN")
+
+Output(8,9,round(F,1))
+
+Output(8,15,"MOA")
+
+Output(8,19,round(G,1))
+
+Output(8,24,"MIL")
+
+End
+
+Output(9,1,"WND:")
+
+Output(9,6,round(Y,1))
+
+Output(9,12,"MOA")
+
+Output(9,16,round(S,1))
+
+Output(9,21,"MIL")
+
+Output(10,1,"<:YDS  >:WIND  [ENT]:MENU")
+
+Else
+
+Output(1,1,"+========================+")
+
+Output(1,4,Str1)
+
+If L=1:Then
+
+Output(2,1,"RNG:")
+
+Output(2,5,round(N/3,0))
+
+Output(2,10,"YD")
+
+Output(2,14,"TOF:")
+
+Output(2,18,round(T,2))
+
+Output(2,23,"S")
+
+Output(3,1,"VEL:")
+
+Output(3,5,round(U,0))
+
+Output(3,10,"FPS")
+
+If U≥1.10*M:Output(3,14,"SUP")
+
+If (U<1.10*M)(U≥0.87*M):Output(3,14,"TRN")
+
+If U<0.87*M:Output(3,14,"SUB")
+
+Output(3,18,"(M")
+
+Output(3,20,round(U/M,2))
+
+Output(3,24,")")
+
+Else
+
+Output(2,1,"SLN:")
+
+Output(2,5,round(N/3,0))
+
+Output(2,10,"YD")
+
+Output(2,14,"ANG:")
+
+Output(2,18,round(Q,0))
+
+Output(2,22,"DEG")
+
+Output(3,1,"HRZ:")
+
+Output(3,5,round((N/3)*cos(Q),0))
+
+Output(3,10,"YD")
+
+Output(3,14,"COS:")
+
+Output(3,18,round(cos(Q),2))
+
+End
+
+Output(4,1,"+------ ELEVATION -------+")
+
+Output(5,1,"POI:")
+
+Output(5,5,round(E,1))
+
+Output(5,12,"IN")
+
+If round(E,1)=0:Then
+
+Output(5,15,"DEAD ZERO!")
+
+Output(6,1,"ELV: ON ZERO (0.0 MOA/MIL)")
+
+Else
+
+Output(5,15,"1/4:")
+
+Output(5,19,round(4*F,0))
+
+Output(5,24,"CK")
+
+If E<0:Output(6,1,"UP:")
+
+If E>0:Output(6,1,"DN:")
+
+Output(6,4,round(F,1))
+
+Output(6,10,"MOA")
+
+Output(6,14,round(G,1))
+
+Output(6,19,"MIL")
+
+Output(6,23,round(10*G,0))
+
+Output(6,26,"C")
+
+End
+
+Output(7,1,"+------- WINDAGE --------+")
+
+If W=0:Then
+
+Output(8,1,"WND: CALM (NO WIND)")
+
+Output(9,1,"ADJ: 0.0 MOA / 0.0 MIL")
+
+Else
+
+Output(8,1,"WND:")
+
+Output(8,5,round(W,0))
+
+Output(8,8,"M@")
+
+Output(8,10,round(A,0))
+
+Output(8,13,"D")
+
+Output(8,15,"DRF:")
+
+Output(8,19,round(K,1))
+
+Output(8,25,"IN")
+
+Output(9,1,"ADJ:")
+
+Output(9,5,round(Y,1))
+
+Output(9,10,"MOA")
+
+Output(9,14,round(S,1))
+
+Output(9,19,"MIL")
+
+Output(9,23,round(4*Y,0))
+
+Output(9,26,"C")
+
+End
+
+If L=3:Then
+
+Output(10,1,"<:YDS ^:ANG >:WND ENT:MNU")
+
+Else
+
+Output(10,1,"<:YDS  >:WIND  [ENT]:MENU")
+
+End
+
+End
+
+getKey
+
+0→J
+
+Repeat J:getKey→J:End
+
+3*P→X
+
+N+3→N
+
+End
+
+End
+
+End
+
+Goto 5
+
+Lbl Q
+
+ClrDraw
+
+AxesOn:FnOn:ZStandard
+
+BorderColor 1
+
+BackgroundOff
+
+ClrHome
