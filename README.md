@@ -53,8 +53,12 @@ Self-contained ballistics calculator built for TI-84 Plus CE and TI-84 Plus CE P
 - `windage.png` - Wind input screen capture
 - `LICENSE` - MIT License
 - `README.md` - Project documentation
+- - `src/BL4CKWATER5-Ballistics.txt` - Readable plain-text TI-BASIC source code (for auditing, reference, or pull requests; use the `.8xp` binary to install on a calculator)
 
 ## Installation
+
+Download the latest ready-to-transfer `.8xp` file from the **Releases** page on the right sidebar. If you just want to inspect the math and code, view the plain-text source in [`src/BL4CKWATER5-Ballistics.txt`](src/BL4CKWATER5-Ballistics.txt).
+
 1. Connect your TI-84 Plus CE / CE Python calculator to your computer and open TI Connect CE.
 2. Open Calculator Explorer (or the Send to Calculators workspace).
 3. Drag and drop `BL4CKWATER5 BALLISTICS TI-84 CE 2015-2016.8xp` from the repository root onto your calculator.
