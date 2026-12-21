@@ -7,11 +7,14 @@ Self-contained ballistics calculator built for TI-84 Plus CE and TI-84 Plus CE P
 - **Not supported:** Monochrome TI-83, TI-84 Plus, or Silver Edition
 
 ## Screenshots
-- **Title Screen:** ![Title Screen Screenshot](Title%20Screen%20Screenshot)
-- **Main Menu:** ![Main Menu Screenshot](Main%20Menu%20Screenshot)
-- **Range Setup (Example 1):** ![Example Screenshot 1](Example%20Screenshot%201)
-- **Range Table:** ![Range Table Screenshot](Range%20Table%20Screenshot)
-- **Windage Input:** ![Windage Screenshot](Windage%20Screenshot)
+
+| Title Screen | Main Menu |
+| :---: | :---: |
+| [title-screen.png] | [main-menu.png] |
+
+| Range Setup (Example 1) | Range Table | Windage Input |
+| :---: | :---: | :---: |
+| [example-setup.png] | [range-table.png] | [windage.png] |
 
 ## Features
 - 15 rifle presets + Custom profile (16 total) with editable zero range and sight height, organized across Rimfire/AR-15, Short Action/Brush, Long Action/Magnum, and Standard/High Velocity categories:
@@ -37,11 +40,11 @@ Self-contained ballistics calculator built for TI-84 Plus CE and TI-84 Plus CE P
 
 ## Repository Files
 - `BL4CKWATER5 BALLISTICS TI-84 CE 2015-2016.8xp` - Compiled TI-BASIC program file
-- `Title Screen Screenshot` - Title screen capture
-- `Main Menu Screenshot` - Main menu capture
-- `Example Screenshot 1` - Range setup example (.223 Rem 55gr, 100-600 yd)
-- `Range Table Screenshot` - Range table output capture
-- `Windage Screenshot` - Wind input screen capture
+- `title-screen.png` - Title screen capture
+- `main-menu.png` - Main menu capture
+- `example-setup.png` - Range setup example (.223 Rem 55gr, 100-600 yd)
+- `range-table.png` - Range table output capture
+- `windage.png` - Wind input screen capture
 - `LICENSE` - MIT License
 - `README.md` - Project documentation
 
